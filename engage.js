@@ -50,7 +50,7 @@
 
     box.innerHTML =
       '<div class="eng-bar">' +
-        '<button class="eng-btn" id="eng-like" type="button">\u2661 Like</button>' +
+        '<button class="eng-btn" id="eng-like" type="button">\u2661 React</button>' +
         '<button class="eng-btn" id="eng-comment" type="button">\uD83D\uDCAC Comment</button>' +
         '<button class="eng-btn" id="eng-share" type="button">\u2197 Share</button>' +
       '</div>' +
@@ -60,6 +60,7 @@
         '<a class="eng-btn" target="_blank" rel="noopener" href="https://wa.me/?text=' + enc(title + ' ' + url) + '">WhatsApp</a>' +
         '<button class="eng-btn" id="eng-copy" type="button">Copy link</button>' +
       '</div>' +
+      '<p class="eng-note" style="margin-top:14px">Comments and reactions use GitHub sign-in.</p>' +
       '<div id="comments"></div>';
 
     function toComments() {

@@ -21,7 +21,7 @@ Kasign is a graphic design practice focused mostly on print and editorial design
 
 ## Work shown on the site
 
-- **Calendars** for 2019 through 2026, combining photos, quotes, and U.S. federal or Nepali holiday dates. Today's calendars also live in the app [Kalendar by Kasign](https://kartproduction.github.io/kalendarbykasign/).
+- **Calendars** for 2019 through 2026, plus a Nepali calendar for 2018, combining photos, quotes, and U.S. federal or Nepali holiday dates. Today's calendars also live in the app [Kalendar by Kasign](https://kartproduction.github.io/kalendarbykasign/).
 - **Wallpapers** made entirely from original photography
 - **Identity and editorial pieces**, such as a visual identity, a magazine spread, and a package redesign
 - **Posters and flyers**, including an awareness poster and a seasonal flyer
@@ -32,7 +32,8 @@ Kasign is a graphic design practice focused mostly on print and editorial design
 A single page with these sections:
 
 - **Home:** an introduction and the four services
-- **Design blog:** dated project write-ups, each with its own page
+- **Design blog:** dated project write-ups, each with its own page, including the apps Kalm, Kutout, Kalendar by Kasign, and Kauncher
+- **Like, comment, and share:** each post has share buttons and a comment box (see below)
 - **About:** the design principles behind the work
 - **Contact:** ways to get in touch
 
@@ -40,11 +41,13 @@ A single page with these sections:
 
 A static single-page website hosted on GitHub Pages. It uses hash-based navigation (for example `#blog` and `#about`), a theme toggle, and a responsive layout.
 
+Comments and reactions on posts come from [Giscus](https://giscus.app), which stores them as GitHub Discussions in this repository, so visitors need a GitHub account to comment or react. The behavior is in `engage.js`.
+
 ## License
 
-Copyright (c) 2026 Kart Production. All rights reserved.
+Copyright (c) 2013-2026 Kart Production. All rights reserved.
 
-You may share a link to the website, or a credited screenshot of a single project that links back to the original page. You may not copy, download for reuse, modify, republish, or create look-alike versions of the designs. Where a project shows a client's brand or product, those marks belong to their owners. See [LICENSE](LICENSE) for the full terms.
+You may share a link to the website, or a credited screenshot of a single project that links back to the original page. You may not copy, download for reuse, modify, republish, or create look-alike versions of the designs. Brands shown in client, concept, or practice projects belong to their owners and are not affiliated with Kasign. Comments left by visitors belong to their authors. See [LICENSE](LICENSE) for the full terms.
 
 ## Contact
 
