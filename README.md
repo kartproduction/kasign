@@ -32,7 +32,7 @@ Kasign is a graphic design practice focused mostly on print and editorial design
 A single page with these sections:
 
 - **Home:** an introduction and the four services
-- **Design blog:** dated project write-ups, each with its own link, including the apps Kalm, Kutout, Kalendar by Kasign, Kauncher, and Kames
+- **Design blog:** dated project write-ups, each with its own link, including the apps Kalm, Kutout, Kalendar by Kasign, Kauncher, Kames, and Kackup & Kestore
 - **Like, comment, and share:** each post has share buttons and a comment box (see below)
 - **About:** the design principles behind the work
 - **Contact:** ways to get in touch
